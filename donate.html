@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+    <title>Donate</title>
+</head>
+
+<body>
+
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <main class="main1">
+
+        <header>
+            <a href="index.html" id="img"><img src="./assets/logo.png" id="img1"></a>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="donations.html">Explore Donations</a>
+                    </li>
+                    <li>
+                        <a href="donate.html">Donate</a>
+                    </li>
+                    <li>
+                        <a href="pantry.html">My Pantry</a>
+                    </li>
+                    <li>
+                        <a href="recipes.html">Find a Recipe</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+
+            <div class="points">
+                <img src="./assets/star.png">
+                <h2 id="points"></h2>
+            </div>
+        </header>
+
+        <div class="message hidden" id="message">
+            <h2>Submitted!</h2>
+            <h4>Every action, no matter the worth or size, is a step forward to a better life.</h4>
+            <img src="./assets/thanks.png">
+            <button id="closemessage">Close</button>
+        </div>
+
+        <div class="maincontent2">
+            <div id="form">
+                <h1 id="title2">Donor Dashboard</h1>
+                <h4 id="description1">Create and manage your food donation listings.</h4>
+
+                <form id="formid">
+                    <div class="form-area">
+                        <label id="title1">Food Title</label>
+                        <input type="text" id="titleinput" placeholder="e.g 2 boxes of fresh tomatoes" required>
+                    </div>
+                    <div class="form-area">
+                        <label id="quantity">Quantity</label>
+                        <input type="text" id="quantityinput" placeholder="e.g 15 servings" required>
+                    </div>
+                    <div class="form-area">
+                        <label id="location">Pickup Location</label>
+                        <input type="text" id="locationinput" placeholder="address" required>
+                    </div>
+                    <div class="form-area">
+                        <label id="expiration">Expiration Date</label>
+                        <input type="text" id="expirationinput" placeholder="dd/mm/yyyy" required>
+                    </div>
+                    <div class="form-area">
+                        <label id="number">Phone Number</label>
+                        <input type="text" id="numberinput" placeholder="+xxx xx xxx xxx" required>
+                    </div>
+
+
+                    <button type="submit" id="button">Donate</button>
+                </form>
+
+
+            </div>
+
+            <div class="mydonations">
+                <h3>
+                    My Donations
+                </h3>
+                <div id="scrolling"></div>
+            </div>
+
+
+        </div>
+
+
+
+
+        <footer>
+            <div class="footer">
+                <p><span id="quote">"Everybody can be great. Because anybody can serve. You don't have to have a college
+                        degree to serve.
+                        You don't have to make your subject and your verb agree to serve...You don't have to know the
+                        secod
+                        theory of thermodynamics in physics to serve. You only need a heart full of grace. A soul
+                        generated
+                        by love."</span> — Martin Luther King.</p>
+                <h4 id="copyright">Zainab Markabawi<br> ©2026<br> <span
+                        style="font-family: cursive;; color: rgb(188, 173, 173);">Food Loop</span></h4>
+                <ul id="footerul">
+                    <li>
+                        <a href="donate.html">Back to Top</a>
+                    </li>
+                    <li>
+                        <a href="rewards.html">Points & Rewards</a>
+                    </li>
+                    <li>
+                        <a href="nutrition.html">Nutritional Facts</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

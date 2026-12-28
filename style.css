@@ -1,0 +1,1189 @@
+* {
+    box-sizing: border-box;
+}
+
+#preloader {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #204b2b;
+    z-index: 2000;
+    transition: opacity 0.5s, visibility 0.5s;
+}
+
+#preloader.done {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid rgba(255, 255, 255, 0.25);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f3dc;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    background-color: #f5f3dc;
+    box-shadow: 8px 0px 10px #204b2b;
+    padding: 10px;
+    align-items: center;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+nav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    font-size: 12px;
+    transition: all 0.2s ease-in-out;
+
+}
+
+nav ul li a:hover {
+    border-bottom: 2px solid black;
+    transform: scale(1.1);
+
+}
+
+#img {
+    display: inline-block;
+    width: 5%;
+    height: 100%;
+}
+
+#img1 {
+    width: 100%;
+    height: 20%;
+}
+
+#points {
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #204b2b;
+}
+
+.points img {
+    width: 20%;
+    height: 20%;
+
+}
+
+.points {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #d6e5a8;
+    width: 10%;
+    border-radius: 30px;
+    padding: 3px;
+}
+
+#title {
+    font-family: sans-serif;
+    color: #204b2b;
+    font-size: 50px;
+    white-space: nowrap;
+}
+
+#maincontent {
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 250px;
+}
+
+#maincontent p {
+    font-family: monospace;
+
+}
+
+.SDGs {
+    list-style-type: none;
+    margin-left: -90px;
+}
+
+#serving {
+    font-family: sans-serif;
+    letter-spacing: 3px;
+
+}
+
+.desc {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#sdg {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.button {
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    border: 2px solid #204b2b;
+    padding: 10px;
+    border-radius: 15px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 4px 4px 4px #818682;
+}
+
+#buttons1 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.pantry {
+    color: #204b2b;
+    transition: all 0.2s ease-in-out;
+}
+
+.donate {
+    background-color: #204b2b;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.donate:hover {
+    background-color: #da7e63;
+    border-color: #da7e63;
+}
+
+.pantry:hover {
+    background-color: #da7e63;
+    border-color: #da7e63;
+    color: white;
+}
+
+#specialties {
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+    margin-top: 100px;
+}
+
+#specialties img {
+    width: 20%;
+    height: 20%;
+}
+
+.footer p {
+    width: 33%;
+    color: white;
+    line-height: 30px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #204b2b;
+    border-top: 2px solid white;
+    padding: 40px;
+    box-shadow: 2px 0px 4px black;
+}
+
+#quote {
+    font-style: italic;
+    color: rgb(171, 169, 169);
+}
+
+#copyright {
+    font-family: sans-serif;
+    letter-spacing: 3px;
+    color: white;
+    font-size: 14px;
+    font-weight: lighter;
+    text-align: center;
+}
+
+#footerul {
+    list-style-type: none;
+    line-height: 34px;
+}
+
+#footerul a {
+    color: white;
+    font-family: sans-serif;
+    font-weight: lighter;
+    font-size: 10px;
+}
+
+#form {
+    padding: 40px;
+    margin-left: 100px;
+}
+
+#title2 {
+    font-family: sans-serif;
+    color: #204b2b;
+    letter-spacing: 2px;
+}
+
+#description1 {
+    font-family: sans-serif;
+    color: #4d8b3b;
+    letter-spacing: 3px;
+    font-weight: lighter;
+}
+
+label {
+    font-family: sans-serif;
+    font-weight: lighter;
+    letter-spacing: 3px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #204b2b;
+}
+
+.form-area {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+
+form {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    width: 100%;
+    gap: 30px;
+}
+
+form #button {
+    padding: 10px;
+    background-color: #204b2b;
+    color: white;
+    border: 1px solid #4d8b3b;
+    border-radius: 8px;
+    width: 100px;
+    transition: all 0.4s ease-in-out;
+}
+
+form #button:hover {
+    background-color: #da7e63;
+    border-color: #da7e63;
+    width: 100%;
+    cursor: pointer;
+}
+
+#form {
+    background-color: #fffffe;
+    width: 50%;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    box-shadow: -4px 4px 4px rgb(185, 185, 185);
+}
+
+.maincontent2 {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: center;
+}
+
+.mydonations {
+    display: flex;
+    flex-direction: column;
+    height: 120vh;
+    background-color: white;
+    border-radius: 16px;
+    width: 25%;
+    align-items: center;
+    box-shadow: 4px 4px 4px rgb(185, 185, 185);
+    padding: 20px;
+}
+
+#scrolling {
+    min-height: 0;
+    flex: 1;
+    overflow-y: auto;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.mydonations h3 {
+    font-family: sans-serif;
+    font-weight: 700;
+    margin-top: 50px;
+    letter-spacing: 3px;
+    color: #204b2b;
+    font-size: 25px;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0px 0px 1000px black;
+    padding: 65px;
+    width: 600px;
+    height: auto;
+    margin-left: 340px;
+    margin-top: 150px;
+    box-sizing: border-box;
+    z-index: 500;
+    border-radius: 30px;
+    position: absolute;
+}
+
+.message img {
+    width: 40%;
+    height: 50%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.message h2,
+h4 {
+    font-family: sans-serif;
+    letter-spacing: 3px;
+    font-weight: lighter;
+    color: #204b2b;
+}
+
+.message h4 {
+    text-align: center;
+}
+
+.message button {
+    border-radius: 12px;
+    padding: 8px;
+    width: 30%;
+    border: 1px solid #204b2b;
+    background-color: #204b2b;
+    color: white;
+    font-family: sans-serif;
+}
+
+.hidden {
+    display: none;
+}
+
+#closemessage {
+    transition: all 0.2s ease-in-out;
+}
+
+#closemessage:hover {
+    background-color: #da7e63;
+    border: 1px solid #da7e63;
+}
+
+#closemessage:active {
+    background-color: #334f3a;
+}
+
+#donations {
+    list-style-type: none;
+    padding: 12px;
+    border-radius: 18px;
+    background-color: rgb(240, 240, 234);
+
+}
+
+.swithe {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: space-around;
+}
+
+.swithe p {
+    color: grey;
+}
+
+.locale {
+    font-family: sans-serif;
+    font-weight: lighter;
+    text-align: center;
+}
+
+.title3 {
+    margin-left: 12px;
+    text-align: center;
+}
+
+.inspiration {
+    width: 50%;
+    margin-top: 80px;
+    margin-bottom: 100px;
+    margin-left: 60px;
+}
+
+#inspiration {
+    font-family: sans-serif;
+    color: #204b2b;
+    line-height: 60px;
+    font-size: 40px;
+}
+
+#donations2 {
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
+    gap: 100px;
+    flex-wrap: wrap;
+
+}
+
+.donationn {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    background-color: #4d8b3b;
+    border-radius: 16px;
+    padding: 12px;
+    width: 300px;
+    box-shadow: 4px 9px 9px rgb(181, 159, 159);
+}
+
+.donationn h2 {
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    font-weight: 800;
+}
+
+.expiration-serving {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.donationn p {
+    color: #97b78e;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+}
+
+.donationn h4 {
+    text-align: center;
+    color: white;
+}
+
+.title5 {
+    padding: 50px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.title5 h1 {
+    line-height: 60px;
+    font-family: sans-serif;
+    color: #204b2b;
+    font-size: 35px;
+    white-space: nowrap;
+}
+
+#recipebutton {
+    text-decoration: none;
+    background-color: #204b2b;
+    color: white;
+    transition: all 0.3s ease-in-out;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    font-weight: lighter;
+    padding: 10px;
+    border-radius: 8px;
+    width: 35%;
+    text-align: center;
+    border: 1px solid #204b2b;
+}
+
+#recipebutton:hover {
+    background-color: #da7e63;
+    border: 1px solid #da7e63;
+}
+
+.top1 {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+}
+
+.form {
+    background-color: white;
+    padding: 20px;
+    margin-top: 60px;
+    margin-bottom: 100px;
+    border-radius: 20px;
+    width: 30%;
+    box-shadow: 4px 4px 4px rgb(116, 114, 114);
+}
+
+#pantry {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 70px;
+    padding: 40px;
+}
+
+.fooditem {
+    background-color: #4d8b3b;
+    border-radius: 16px;
+    padding: 21px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 8px 8px 8px rgb(172, 168, 168);
+}
+
+.fooditem h4 {
+    color: white;
+    font-weight: 800;
+}
+
+.fooditem p {
+    font-family: sans-serif;
+    color: white;
+    letter-spacing: 2px;
+}
+
+#expiry {
+    color: black;
+    background-color: white;
+    border-radius: 16px;
+    padding: 12px;
+    font-size: 12px;
+}
+
+#title6 {
+    font-family: sans-serif;
+    color: #204b2b;
+    text-align: center;
+    margin-top: 60px;
+    font-weight: lighter;
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.buttons {
+    position: absolute;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-left: 380px;
+    margin-top: 20px;
+}
+
+.buttons img {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+#formSearch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#formSearch input {
+    width: 35%;
+    border-radius: 26px;
+    border: none;
+    box-shadow: 4px 4px 4px rgb(148, 145, 145);
+    margin-top: 20px;
+}
+
+#recipes,
+#nutritionrep {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-left: 40px;
+    margin-bottom: 100px;
+}
+
+.recipe1,
+.nutritioncard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #de937c;
+    width: 30%;
+    height: 380px;
+    border-radius: 23px;
+    padding: 12px;
+}
+
+.recipe1 h4 {
+    font-family: sans-serif;
+    font-weight: lighter;
+    color: white;
+    text-align: center;
+
+}
+
+.recipe1 img {
+    width: 70%;
+    height: 70%;
+    border-radius: 10px;
+}
+
+.donationn2 {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #4d8b3b;
+    border-radius: 16px;
+    padding: 6px;
+    width: 200px;
+    box-shadow: 4px 9px 9px rgb(181, 159, 159);
+    height: 200px;
+}
+
+.donationn2 h4 {
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    font-weight: 800;
+}
+
+.expiration-serving {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.donationn2 p {
+    color: #b6c3b2;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.donationn2 h5 {
+    text-align: center;
+    color: white;
+}
+
+.nutritioncard h2 {
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    font-weight: 900;
+}
+
+.nutritioncard p {
+    font-family: sans-serif;
+    text-align: center;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.nutritioncard {
+    height: 450px;
+}
+
+.title8 {
+    color: #204b2b;
+    font-family: sans-serif;
+    width: 50%;
+    padding: 30px;
+}
+
+.maincontent7 {
+    padding: 40px;
+}
+
+.rewards {
+    background-color: #204b2b;
+    display: flex;
+    flex-direction: row;
+    border-radius: 25px;
+    padding: 12px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+    width: 48%;
+}
+
+.rewards h2 {
+    font-family: sans-serif;
+    color: white;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.rewards img {
+    width: 40%;
+    height: 80%;
+    border-radius: 16px;
+}
+
+#action {
+    position: absolute;
+    margin-left: 380px;
+    margin-top: 120px;
+}
+
+#action p {
+    font-family: sans-serif;
+    color: white;
+    letter-spacing: 4px;
+}
+
+#action button {
+    border-radius: 12px;
+    color: black;
+    font-family: sans-serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 14px;
+    width: 120px;
+    border: 1px solid white;
+    background-color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+#action button:hover {
+    background-color: #bfc7c0;
+    border-color: #bfc7c0;
+}
+
+.rewardsall {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#flyiaa {
+    object-fit: cover;
+}
+
+#indent {
+    text-indent: 2em;
+    line-height: 40px;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+.title9 {
+    display: flex;
+    padding: 40px;
+    flex-direction: column;
+}
+
+.title9 h1 {
+    font-family: sans-serif;
+    color: #204b2b;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+@media (max-width: 1100px) {
+
+
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        position: static;
+    }
+
+    #img {
+        width: 48px;
+    }
+
+    #img1 {
+        height: auto;
+    }
+
+    .points {
+        width: auto;
+        padding: 3px 12px;
+        gap: 6px;
+    }
+
+    .points img {
+        width: 20px;
+        height: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        padding: 0;
+        margin: 8px 0 0;
+    }
+
+
+    #maincontent {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    #title {
+        font-size: 30px;
+        white-space: normal;
+    }
+
+    #buttons1 {
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .button {
+        width: 50%;
+    }
+
+    #specialties {
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 40px;
+    }
+
+    #specialties img {
+        width: 30%;
+        height: auto;
+    }
+
+    .SDGs {
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .desc {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+
+    .maincontent2 {
+        flex-direction: column;
+        gap: 20px;
+        padding-bottom: 30px;
+    }
+
+    #form {
+        width: 92%;
+        margin: 16px 0 0;
+        padding: 20px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .mydonations {
+        width: 92%;
+        height: auto;
+    }
+
+    .mydonations h3 {
+        margin-top: 10px;
+    }
+
+    #scrolling {
+        width: 100%;
+        max-height: 420px;
+        gap: 20px;
+    }
+
+    .donationn2 {
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .message {
+        position: fixed;
+        top: 80px;
+        left: 5%;
+        width: 90%;
+        margin: 0;
+        padding: 24px;
+    }
+
+
+    .inspiration {
+        width: auto;
+        margin: 30px 20px;
+    }
+
+    #inspiration {
+        font-size: 24px;
+        line-height: 36px;
+    }
+
+    #donations2 {
+        flex-direction: column;
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .donationn {
+        width: 100%;
+    }
+
+
+    .top1 {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .title5 {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .title5 h1 {
+        font-size: 24px;
+        line-height: 36px;
+        white-space: normal;
+    }
+
+    #recipebutton {
+        width: 100%;
+    }
+
+    .form {
+        width: 92%;
+        margin: 0 auto 30px;
+    }
+
+    #pantry {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .fooditem {
+        width: 100%;
+    }
+
+
+    #title6 {
+        margin: 30px 0;
+        padding: 0 16px;
+    }
+
+    #formSearch {
+        flex-direction: row;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    #formSearch input {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+    }
+
+    .buttons {
+        position: static;
+        margin: 20px 0 0;
+    }
+
+    #recipes,
+    #nutritionrep {
+        flex-direction: column;
+        margin: 0 16px 40px;
+        gap: 20px;
+    }
+
+    .recipe1,
+    .nutritioncard {
+        width: 100%;
+        height: auto;
+    }
+
+    .recipe1 img {
+        width: 80%;
+        height: auto;
+    }
+
+
+    .maincontent7 {
+        padding: 16px;
+    }
+
+    .title8 {
+        width: 100%;
+        padding: 0;
+    }
+
+    .rewards {
+        width: 100%;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .rewards img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    #action {
+        position: static;
+        margin: 12px 0 0;
+        text-align: center;
+    }
+
+
+    .title9 {
+        padding: 20px;
+    }
+
+    #indent {
+        line-height: 30px;
+        letter-spacing: 0;
+    }
+
+
+    .footer {
+        flex-direction: column;
+        padding: 24px;
+        text-align: center;
+    }
+
+    .footer p {
+        width: 100%;
+    }
+
+    #footerul {
+        padding: 0;
+    }
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        position: sticky;
+    }
+
+    #img {
+        width: 48px;
+    }
+
+    #img1 {
+        height: auto;
+    }
+
+    .points {
+        width: auto;
+        padding: 3px 12px;
+        gap: 6px;
+    }
+
+    .points img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 1;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: #204b2b;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        order: 2;
+        width: 100%;
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 0;
+        margin: 12px 0;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+}
+
+#SDGp {
+    line-height: 1.8em;
+}
+
+.sdg1 {
+    font-family: sans-serif;
+    font-size: 30px;
+    color: black;
+    text-shadow: 4px 4px 2px rgb(126, 123, 123);
+}
